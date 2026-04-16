@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- 
+  Línea que conecta el XML con el XSLT.
+  Permite que el navegador transforme automáticamente el XML en HTML.
+-->
+<?xml-stylesheet type="text/xsl" href="mercadillo.xsl"?>
+<!-- 
+  Elemento raíz del documento.
+  Contiene todo el inventario del mercadillo.
+-->
+<inventario
+xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:noNamespaceSchemaLocation="mercadillo.xsd">
+
+  <item>
+
+  <!-- Identificador único del producto -->
+    <id>1</id>
+
+  <!-- Nombre del objeto -->
+    <nombre>Ratón inalámbrico</nombre>
+
+  <!-- Tipo o categoría del producto -->
+    <categoria>Electrónica</categoria>
+
+  <!-- Estado del producto: Nuevo o Usado -->
+    <estado>Usado</estado>
+
+  <!-- Nombre del propietario -->
+    <propietario>Juan</propietario>
+  </item>
+
+ <!-- ========================= -->
+  <!-- ITEM 2 -->
+  <!-- ========================= -->
+  <item>
+    <id>2</id>
+    <nombre>Teclado mecánico</nombre>
+    <categoria>Electrónica</categoria>
+    <estado>Nuevo</estado>
+    <propietario>María</propietario>
+  </item>
+
+  <!-- ========================= -->
+  <!-- ITEM 3 -->
+  <!-- ========================= -->
+  <item>
+    <id>3</id>
+    <nombre>Cable HDMI</nombre>
+    <categoria>Accesorios</categoria>
+    <estado>Usado</estado>
+    <propietario>Carlos</propietario>
+  </item>
+
+  <!-- ========================= -->
+  <!-- ITEM 4 -->
+  <!-- ========================= -->
+  <item>
+    <id>4</id>
+    <nombre>Auriculares</nombre>
+    <categoria>Audio</categoria>
+    <estado>Nuevo</estado>
+    <propietario>Lucía</propietario>
+  </item>
+
+  <!-- ========================= -->
+  <!-- ITEM 5 -->
+  <!-- ========================= -->
+  <item>
+    <id>5</id>
+    <nombre>Webcam HD</nombre>
+    <categoria>Video</categoria>
+    <estado>Usado</estado>
+    <propietario>Pedro</propietario>
+  </item>
+
+</inventario>
